@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import "tailwindcss";
+@layer theme, base, components, utilities;
+
+@layer components {
+    .mainBtn {
+        @apply bg-[#F29724] mx-5 text-lg py-2 text-start rounded-xl cursor-pointer text-white font-bold shadow-lg shadow-[#F29724] hover:shadow-none hover:scale-105 transition duration-150;
+    }
+
+    .btn {
+        @apply bg-white mx-5 text-lg border border-gray-300 py-2 text-start rounded-xl cursor-pointer hover:shadow-xl shadow-orange-100 hover:scale-105 transition duration-150;
+    }
+    .categoryBtn1{
+        @apply cursor-pointer border text-gray-500 border-gray-400 rounded-3xl px-4 py-2 shadow hover:bg-white hover:shadow-xl transition duration-250;
+    }
+    .categoryBtn2{
+        @apply cursor-pointer bg-black border text-white  rounded-3xl px-4 py-2 shadow  hover:shadow-xl transition duration-250;
+    }
+}
+
+@layer utilities {
+    .font-pacifico {
+        font-family: 'Pacifico', cursive;
+    }
+}
+
+body {
+    background-color: #F4F2EE;
+}
